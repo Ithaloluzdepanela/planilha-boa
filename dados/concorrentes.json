@@ -1,0 +1,66 @@
+{
+  "videos": [
+    {
+      "canal": "Middle 8",
+      "titulo": "Hey Ya! - The Song Everyone Misunderstood",
+      "musica": "Hey Ya! - OutKast",
+      "url": "https://www.youtube.com/watch?v=example1",
+      "gancho": "Everyone misunderstood this song…",
+      "duracao_min": 12.0,
+      "tempo_primeira_revelacao_seg": 45,
+      "tipo_historia": "Letra + contexto",
+      "cta": "Se inscreva para mais análises de letras mal-entendidas",
+      "views": 1850000,
+      "likes": 94000,
+      "comentarios": 3800,
+      "data_publicacao": "2024-03-14",
+      "nota_obsidian": "",
+      "id": "8f14e45f-ceea-467e-a0ee-000000000001",
+      "criado_em": "2026-07-31T09:00:00"
+    },
+    {
+      "canal": "Polyphonic",
+      "titulo": "How Queen Broke Every Rule with Bohemian Rhapsody",
+      "musica": "Bohemian Rhapsody - Queen",
+      "url": "https://www.youtube.com/watch?v=example2",
+      "gancho": "How Queen broke every rule…",
+      "duracao_min": 18.0,
+      "tempo_primeira_revelacao_seg": 90,
+      "tipo_historia": "História + produção",
+      "cta": "Deixe um comentário com sua teoria musical favorita",
+      "views": 3200000,
+      "likes": 210000,
+      "comentarios": 9100,
+      "data_publicacao": "2023-11-02",
+      "nota_obsidian": "",
+      "id": "8f14e45f-ceea-467e-a0ee-000000000002",
+      "criado_em": "2026-07-31T09:00:00"
+    },
+    {
+      "canal": "Estopa Analysis",
+      "titulo": "The Sample No One Noticed in Praise You",
+      "musica": "Praise You - Fatboy Slim",
+      "url": "https://www.youtube.com/watch?v=example3",
+      "gancho": "This sample changed dance music forever…",
+      "duracao_min": 9.5,
+      "tempo_primeira_revelacao_seg": 30,
+      "tipo_historia": "Sample breakdown",
+      "cta": "Clique no link da descrição para a playlist completa",
+      "views": 640000,
+      "likes": 28000,
+      "comentarios": 1200,
+      "data_publicacao": "2024-06-20",
+      "nota_obsidian": "",
+      "id": "8f14e45f-ceea-467e-a0ee-000000000003",
+      "criado_em": "2026-07-31T09:00:00"
+    }
+  ],
+  "tipos_historia": [
+    "Letra + contexto",
+    "História + produção",
+    "Sample breakdown",
+    "Teoria musical",
+    "Biografia",
+    "Making of"
+  ]
+}
